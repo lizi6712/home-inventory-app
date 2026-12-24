@@ -1,0 +1,6 @@
+{
+  "name": "prompt-bar",
+  "version": "0.1.0",
+  "description": "A bar above the prompt: context, 5h and 7d usage, prompt cache status, and a Master prompt rewrite button.",
+  "types": "./types/index.d.ts"
+}
